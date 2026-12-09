@@ -1,0 +1,42 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Gradle files
+.gradle/
+build/
+app/build/
+*/build/
+
+# Local configuration & SDK paths
+local.properties
+/local.properties
+
+# Android Studio / IntelliJ IDE files
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+
+# Crash dumps and logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# Secrets, API keys, and signing configs
+google-services.json
+**/google-services.json
+*.keystore
+*.jks
+*.p12
+.env
+.env.*
+keystore.properties
